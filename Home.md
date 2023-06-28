@@ -1,2 +1,2 @@
-## Welcome to the FPS_PhysOcn wiki!
-# Here we house the data
+# Welcome to the FPS_PhysOcn wiki!
+The Frying Pan Shoals project is working towards creating mooring systems that house an ADCP, Fluorometer, and CTD. The end goal is to understand the movement of sediment and temperature drifts along the spine and sides of the shoal.  
